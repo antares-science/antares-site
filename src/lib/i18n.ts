@@ -92,8 +92,8 @@ export const dict: Record<Locale, Dict> = {
       ],
     },
     daran: {
-      title: "Фирменный книжный магазин «Антареса»",
-      text: "Все книги издательства в одном месте. Оплата ArCa, Idram, Telcell. Самовывоз: ул. Исаакяна, 16а, Ереван.",
+      title: "«Даран» — единственный партнёр «Антареса», который продаёт все наши книги",
+      text: "Только в «Даране» есть все книги издательства «Антарес». Оплата ArCa, Idram, Telcell. Самовывоз: ул. Исаакяна, 16а, Ереван.",
       shop: "Перейти в магазин", news: "Новинки",
       pageTitle: "«Даран» — книги «Антареса»",
       pageText: "Каталог, корзина и онлайн-оплата появятся здесь после подключения эквайринга банка.",
@@ -163,8 +163,8 @@ export const dict: Record<Locale, Dict> = {
       ],
     },
     daran: {
-      title: "«Անտարես»-ի ֆիրմային գրախանութը",
-      text: "Հրատարակչության բոլոր գրքերը՝ մեկ տեղում։ Վճարում՝ ArCa, Idram, Telcell։ Ինքնատարում՝ Իսահակյան 16ա, Երևան։",
+      title: "«Դարան»՝ «Անտարես»-ի միակ գործընկերը, որը վաճառում է մեր բոլոր գրքերը",
+      text: "Միայն «Դարան»-ում կգտնեք «Անտարես» հրատարակչության բոլոր գրքերը։ Վճարում՝ ArCa, Idram, Telcell։ Ինքնատարում՝ Իսահակյան 16ա, Երևան։",
       shop: "Անցնել խանութ", news: "Նորույթներ",
       pageTitle: "«Դարան»՝ «Անտարես»-ի գրքերը",
       pageText: "Կատալոգը, զամբյուղը և առցանց վճարումը կհայտնվեն այստեղ բանկային էքվայրինգի միացումից հետո։",
@@ -234,8 +234,8 @@ export const dict: Record<Locale, Dict> = {
       ],
     },
     daran: {
-      title: "Antares's own bookshop",
-      text: "Every Antares book in one place. Pay with ArCa, Idram or Telcell. Pick-up: 16a Isahakyan St, Yerevan.",
+      title: "Daran — the only Antares partner that sells every Antares book",
+      text: "Only at Daran will you find every book published by Antares. Pay with ArCa, Idram or Telcell. Pick-up: 16a Isahakyan St, Yerevan.",
       shop: "Go to the shop", news: "New titles",
       pageTitle: "Daran — books by Antares",
       pageText: "The catalogue, cart and online payment will appear here once card acquiring is connected.",
