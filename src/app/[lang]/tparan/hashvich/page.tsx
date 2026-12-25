@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Calculator from "@/components/Calculator";
 import { contact, dict, isLocale, locales, type Locale } from "@/lib/i18n";
+import { extra } from "@/lib/i18n-extra";
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 export default async function CalcPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang: raw } = await params;
   const t = dict[(isLocale(raw) ? raw : "hy") as Locale].calc;
+  const f = extra[(isLocale(raw) ? raw : "hy") as Locale].form;
   return (
     <div className="wrap section">
       <h1 className="h1">{t.pageTitle}</h1>
@@ -36,6 +38,7 @@ export default async function CalcPage({ params }: { params: Promise<{ lang: str
           <fieldset className="opts">
             <legend>{t.contacts}</legend>
             <div className="fields">
+              <label>{f.deadline}<input type="date" name="deadline" /></label>
               <label>{t.name}<input type="text" name="name" autoComplete="name" /></label>
               <label>{t.phone}<input type="tel" name="phone" autoComplete="tel" /></label>
               <label>{t.email}<input type="email" name="email" autoComplete="email" /></label>

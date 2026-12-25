@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import "../globals.css";
 import { contact, dict, isLocale, localeNames, locales } from "@/lib/i18n";
+import { extra } from "@/lib/i18n-extra";
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -51,6 +52,7 @@ export default async function LangLayout({ children, params }: {
               <Link href={`/${lang}/#print`}>{t.nav.print}</Link>
               <Link href={`/${lang}/#print`}>{t.nav.pack}</Link>
               <Link href={`/${lang}/#print`}>{t.nav.gifts}</Link>
+              <Link href={`/${lang}/tparan/gner/`}>{extra[lang].navPrices}</Link>
               <Link href={`/${lang}/#publish`}>{t.nav.publish}</Link>
               <Link href={`/${lang}/daran/`} className="daran-link">{t.nav.daran}</Link>
               <Link href={`/${lang}/#science`}>{t.nav.science}</Link>
@@ -69,7 +71,7 @@ export default async function LangLayout({ children, params }: {
             <div><div className="logo light">ANTARES</div>{t.footer.company}<br />{t.footer.address}</div>
             <div><strong>{t.footer.contact}</strong><br /><a href={contact.phoneHref}>{contact.phone}</a><br /><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
             <div><strong>{t.footer.sections}</strong><br />{t.nav.print} · {t.nav.pack}<br />{t.nav.publish} · {t.nav.daran}</div>
-            <div><strong>{t.footer.order}</strong><br /><Link href={`/${lang}/tparan/hashvich/`}>{t.hero.calc}</Link><br /><a href={contact.whatsapp}>{t.hero.whatsapp}</a></div>
+            <div><strong>{t.footer.order}</strong><br /><Link href={`/${lang}/tparan/hashvich/`}>{t.hero.calc}</Link><br /><Link href={`/${lang}/tparan/gner/`}>{extra[lang].navPrices}</Link><br /><a href={contact.whatsapp}>{t.hero.whatsapp}</a></div>
           </div>
         </footer>
       </body>

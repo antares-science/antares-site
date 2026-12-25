@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Calculator from "@/components/Calculator";
 import { contact, dict, isLocale, locales, type Locale } from "@/lib/i18n";
+import { extra } from "@/lib/i18n-extra";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params;
@@ -52,6 +53,13 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             <div key={s.label}><div className="stat">{s.value}</div><div className="muted">{s.label}</div></div>
           ))}
         </div>
+        <h2 className="h3" style={{ marginTop: 48 }}>{extra[lang as Locale].byType.title}</h2>
+        <div className="type-stats">
+          {extra[lang as Locale].byType.items.map((s) => (
+            <div key={s.label}><div className="stat">{s.value}</div><div className="muted">{s.label}</div></div>
+          ))}
+        </div>
+        <p className="note">{extra[lang as Locale].byType.note} <Link href={`/${lang}/tparan/gner/`}>{extra[lang as Locale].navPrices} →</Link></p>
       </section>
 
       <section className="band">

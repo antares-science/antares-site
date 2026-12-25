@@ -55,7 +55,8 @@ export const dict: Record<Locale, Dict> = {
     stats: [
       { value: "1992", label: "работаем с этого года" },
       { value: "5 000+", label: "изданных книг" },
-      { value: "1 день", label: "на расчёт сложного заказа" },
+      { value: "608", label: "заказов в типографии за 2025 год" },
+      { value: "165", label: "заказчиков за 2025 год" },
     ],
     calc: {
       kicker: "Цена за 10 секунд", title: "Сколько стоит напечатать книгу?",
@@ -126,7 +127,8 @@ export const dict: Record<Locale, Dict> = {
     stats: [
       { value: "1992", label: "աշխատում ենք այս տարվանից" },
       { value: "5 000+", label: "հրատարակված գիրք" },
-      { value: "1 օր", label: "բարդ պատվերի հաշվարկի համար" },
+      { value: "608", label: "պատվեր տպարանում 2025 թվականին" },
+      { value: "165", label: "պատվիրատու 2025 թվականին" },
     ],
     calc: {
       kicker: "Գինը՝ 10 վայրկյանում", title: "Որքա՞ն արժե գրքի տպագրությունը",
@@ -197,7 +199,8 @@ export const dict: Record<Locale, Dict> = {
     stats: [
       { value: "1992", label: "in business since" },
       { value: "5,000+", label: "books published" },
-      { value: "1 day", label: "to quote a complex job" },
+      { value: "608", label: "print jobs in 2025" },
+      { value: "165", label: "clients in 2025" },
     ],
     calc: {
       kicker: "A price in 10 seconds", title: "How much does it cost to print a book?",
